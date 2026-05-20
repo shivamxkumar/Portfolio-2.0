@@ -1,0 +1,21 @@
+{
+  "name": "Shivam Yadav Portfolio",
+  "short_name": "Shivam.dev",
+  "description": "ECE @ IIIT Surat | BS Data Science @ IIT Madras — Portfolio of Shivam Yadav",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d14",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "ChatGPT Image May 20, 2026, 12_14_43 PM.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "ChatGPT Image May 20, 2026, 12_14_43 PM.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
