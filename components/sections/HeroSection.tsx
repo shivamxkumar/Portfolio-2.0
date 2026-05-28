@@ -348,7 +348,7 @@ export default function HeroSection() {
               {/* Profile photo placeholder */}
               {/* REPLACE THIS: Add your photo as /public/profile.jpg and use <Image src="/profile.jpg" ... /> */}
               <Image
-  src="/profile.png"
+  src="/profile.jpeg"
   alt="Shivam Kumar"
   fill
   className="object-cover"
