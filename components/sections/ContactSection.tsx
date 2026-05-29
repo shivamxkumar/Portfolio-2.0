@@ -41,9 +41,9 @@ const contactLinks = [
   },
   {
     icon: Code2,
-    label: "LeetCode",
-    value: "leetcode.com/u/shivamxydv",
-    href: "https://leetcode.com/u/shivamxydv",
+    label: "Codeforces",
+    value: "codeforces.com/u/shivam_x23",
+    href: "https://codeforces.com/profile/shivam_x23",
     color: "amber",
     desc: "Competitive programming",
   },

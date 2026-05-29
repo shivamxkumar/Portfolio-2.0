@@ -144,7 +144,7 @@ export default function AboutSection() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-emerald-400 mt-0.5">→</span>
-                    Practicing competitive programming on LeetCode
+                    Practicing competitive programming on LeetCode and Codeforces
                   </li>
                 </ul>
               </div>

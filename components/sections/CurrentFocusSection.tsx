@@ -40,8 +40,8 @@ const focuses = [
   {
     icon: Terminal,
     title: "Competitive Programming",
-    desc: "Sharpening algorithmic thinking through daily problem-solving on LeetCode. Focusing on data structures, dynamic programming, and graph algorithms.",
-    tags: ["LeetCode", "C++", "DSA", "Algorithms"],
+    desc: "Sharpening algorithmic thinking through daily problem-solving on Codeforces. Focusing on data structures, dynamic programming, and graph algorithms.",
+    tags: ["Codeforces", "C++", "DSA", "Algorithms"],
     color: "pink",
     status: "Daily",
   },

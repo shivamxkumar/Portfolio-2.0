@@ -15,7 +15,7 @@ const socialLinks = [
   { icon: Github,   href: "https://github.com/shivamxkumar",                    label: "GitHub"   },
   { icon: Linkedin, href: "https://www.linkedin.com/in/shivamxkumar23/",        label: "LinkedIn" },
   { icon: Mail,     href: "mailto:royshivam025@gmail.com",                       label: "Email"    },
-  { icon: Code2,    href: "https://leetcode.com/u/shivamxydv/",                  label: "LeetCode" },
+  { icon: Code2,    href: "https://codeforces.com/profile/shivam_x23",                  label: "LeetCode" },
 ];
 
 export default function Footer() {

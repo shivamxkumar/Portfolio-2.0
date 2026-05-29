@@ -163,8 +163,8 @@ export default function HeroSection() {
     },
     {
       icon: Code2,
-      href: "https://leetcode.com/u/shivamxydv/",
-      label: "LeetCode",
+      href: "https://codeforces.com/profile/shivam_x23",
+      label: "Codeforces",
       color: "hover:text-cyan-400",
     },
     {
