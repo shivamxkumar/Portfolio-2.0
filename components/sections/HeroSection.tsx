@@ -244,7 +244,7 @@ export default function HeroSection() {
             variants={itemVariants}
             className="text-lg md:text-xl text-muted-foreground font-mono mb-3"
           >
-            ECE @ IIIT Surat · BS Data Science @ IIT Madras
+            AI Engineer Intern @Xentovia · ECE @ IIIT Surat · BS Data Science @ IIT Madras
           </motion.p>
 
           {/* Typing subheadline */}
