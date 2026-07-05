@@ -11,7 +11,7 @@ import LoadingScreen from "@/components/ui/LoadingScreen";
 export const metadata: Metadata = {
   metadataBase: new URL("https://shivamkumar.in"),
   title: {
-    default: "Shivam Kumar — ECE & Data Science Engineer",
+    default: "Shivam Kumar — ECE & Data Science Engineering Student",
     template: "%s | Shivam Kumar",
   },
   description:
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://shivamkumar.in",
-    title: "Shivam Kumar — ECE & Data Science Engineer",
+    title: "Shivam Kumar — ECE & Data Science Engineering Student",
     description: "B.Tech ECE @ IIIT Surat | BS Data Science @ IIT Madras.",
     siteName: "Shivam Kumar Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shivam Kumar — ECE & Data Science Engineer",
+    title: "Shivam Kumar — ECE & Data Science Engineering Student",
     description: "B.Tech ECE @ IIIT Surat | BS Data Science @ IIT Madras.",
   },
   robots: {
