@@ -91,7 +91,7 @@ export default function ResumeSection() {
                     Preview
                   </button>
                   <a
-                    href="https://drive.google.com/file/d/1CPeySHInSTVYJHSb0W9JBQfbKWbkpFZm/view?usp=drive_link"
+                    href="https://drive.google.com/file/d/1RPPMZX6EaMjXLgXmNQ0hoJwGUxd01e8J/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 px-4 py-2 rounded-xl glass font-semibold text-sm hover:bg-muted/50 transition-colors"
@@ -137,7 +137,7 @@ export default function ResumeSection() {
                   Preview Resume
                 </button>
                 <a
-                  href="https://drive.google.com/file/d/1CPeySHInSTVYJHSb0W9JBQfbKWbkpFZm/view?usp=drive_link"
+                  href="https://drive.google.com/file/d/1RPPMZX6EaMjXLgXmNQ0hoJwGUxd01e8J/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-500 text-white font-semibold text-sm hover:opacity-90 transition-opacity"
@@ -190,7 +190,7 @@ export default function ResumeSection() {
                     Open
                   </a>
                   <a
-                    href="https://drive.google.com/file/d/1CPeySHInSTVYJHSb0W9JBQfbKWbkpFZm/view?usp=drive_link"
+                    href="https://drive.google.com/file/d/1RPPMZX6EaMjXLgXmNQ0hoJwGUxd01e8J/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-1 text-xs px-3 py-1.5 rounded-lg bg-primary text-primary-foreground font-semibold"
@@ -208,7 +208,7 @@ export default function ResumeSection() {
               </div>
               <div className="flex-1 bg-muted/20">
   <iframe
-    src="https://drive.google.com/file/d/1CPeySHInSTVYJHSb0W9JBQfbKWbkpFZm/preview"
+    src="https://drive.google.com/file/d/1RPPMZX6EaMjXLgXmNQ0hoJwGUxd01e8J/view?usp=sharing"
     width="100%"
     height="100%"
     className="min-h-[70vh]"

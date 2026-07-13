@@ -289,7 +289,7 @@ export default function HeroSection() {
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a
-              href="https://drive.google.com/file/d/1CPeySHInSTVYJHSb0W9JBQfbKWbkpFZm/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1RPPMZX6EaMjXLgXmNQ0hoJwGUxd01e8J/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-6 py-3 rounded-xl glass glass-hover font-semibold transition-all duration-300"
